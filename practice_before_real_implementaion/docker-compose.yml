@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: practice_landlord_standalone_remaster_db
+    environment:
+      POSTGRES_USER: araf_trial_sr
+      POSTGRES_PASSWORD: this-is-a-practice-pass-1
+      POSTGRES_DB: landlord_sr_practice_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - landlord_sr_practice_pgdata:/var/lib/postgresql/data
+
+volumes:
+  landlord_sr_practice_pgdata:
