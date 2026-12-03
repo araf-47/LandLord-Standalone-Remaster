@@ -1,0 +1,432 @@
+<mxfile host="Electron" pages="2">
+  <diagram name="main" id="gTmmBczwdM45yIpHa1qU">
+    <mxGraphModel dx="2310" dy="895" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-94" edge="1" parent="1" source="8L8OD1LxdKQ9QLRkDvUj-13" style="edgeStyle=entityRelationEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=ERmany;endFill=0;sketch=1;curveFitting=1;jiggle=2;" target="8L8OD1LxdKQ9QLRkDvUj-93">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s7sy5UYk_kNAYk7Cmqw4-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;sketch=1;curveFitting=1;jiggle=2;" value="" vertex="1">
+          <mxGeometry height="769" width="299" x="590" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="kQxTsT_R_20wLwrh2PME-53" parent="1" style="rounded=1;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fillColor=default;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;sketch=1;curveFitting=1;jiggle=2;" value="" vertex="1">
+          <mxGeometry height="522" width="448" x="-30" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="2V2z7czBg8QUe03Tiiiw-17" edge="1" parent="1" source="kQxTsT_R_20wLwrh2PME-47" style="edgeStyle=entityRelationEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=ERmany;endFill=0;sketch=1;curveFitting=1;jiggle=2;" target="2V2z7czBg8QUe03Tiiiw-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kQxTsT_R_20wLwrh2PME-15" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="users" vertex="1">
+          <mxGeometry height="383" width="140" x="-4" y="161" as="geometry">
+            <mxRectangle height="30" width="58" x="75" y="161" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kQxTsT_R_20wLwrh2PME-16" parent="kQxTsT_R_20wLwrh2PME-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="- user_id&amp;nbsp;&lt;div&gt;[bigint, pk]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="140" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="kQxTsT_R_20wLwrh2PME-17" parent="kQxTsT_R_20wLwrh2PME-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="- email&lt;div&gt;[unique]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="51" width="140" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="kQxTsT_R_20wLwrh2PME-19" parent="kQxTsT_R_20wLwrh2PME-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="- password_hash" vertex="1">
+          <mxGeometry height="30" width="140" y="111" as="geometry" />
+        </mxCell>
+        <mxCell id="kQxTsT_R_20wLwrh2PME-20" parent="kQxTsT_R_20wLwrh2PME-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="- first_name" vertex="1">
+          <mxGeometry height="30" width="140" y="141" as="geometry" />
+        </mxCell>
+        <mxCell id="kQxTsT_R_20wLwrh2PME-18" parent="kQxTsT_R_20wLwrh2PME-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="- last_name" vertex="1">
+          <mxGeometry height="30" width="140" y="171" as="geometry" />
+        </mxCell>
+        <mxCell id="kQxTsT_R_20wLwrh2PME-23" parent="kQxTsT_R_20wLwrh2PME-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="- date_of_birth" vertex="1">
+          <mxGeometry height="30" width="140" y="201" as="geometry" />
+        </mxCell>
+        <mxCell id="kQxTsT_R_20wLwrh2PME-21" parent="kQxTsT_R_20wLwrh2PME-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="- profile_pic_url&amp;nbsp;&lt;div&gt;[varchar, nullable]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="47" width="140" y="231" as="geometry" />
+        </mxCell>
+        <mxCell id="kQxTsT_R_20wLwrh2PME-57" parent="kQxTsT_R_20wLwrh2PME-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;rounded=0;sketch=1;curveFitting=1;jiggle=2;" value="- contact&lt;div&gt;[varchar, unique]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="51" width="140" y="278" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-49" parent="kQxTsT_R_20wLwrh2PME-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="- created_at&lt;div&gt;[timestampz]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="54" width="140" y="329" as="geometry" />
+        </mxCell>
+        <mxCell id="kQxTsT_R_20wLwrh2PME-46" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;workspaces&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="299" width="168" x="205" y="258" as="geometry" />
+        </mxCell>
+        <mxCell id="kQxTsT_R_20wLwrh2PME-47" parent="kQxTsT_R_20wLwrh2PME-46" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="- workspace_id&lt;div&gt;[bigint, pk]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="43" width="168" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="kQxTsT_R_20wLwrh2PME-48" parent="kQxTsT_R_20wLwrh2PME-46" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="- owner_id&lt;div&gt;[fk]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="43" width="168" y="73" as="geometry" />
+        </mxCell>
+        <mxCell id="kQxTsT_R_20wLwrh2PME-52" parent="kQxTsT_R_20wLwrh2PME-46" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="- workspace_name&lt;div&gt;[varchar]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="43" width="168" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="R4KaF5R6w-9cmmno28Yk-3" parent="kQxTsT_R_20wLwrh2PME-46" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="- currency&lt;div&gt;[varchar (3)]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="43" width="168" y="159" as="geometry" />
+        </mxCell>
+        <mxCell id="A6ADh7u9PMfzOb6IQ9Wu-2" parent="kQxTsT_R_20wLwrh2PME-46" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="- timezone&lt;div&gt;[varchar]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="43" width="168" y="202" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-48" parent="kQxTsT_R_20wLwrh2PME-46" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="- created_at&lt;div&gt;[timestampz]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="54" width="168" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="kQxTsT_R_20wLwrh2PME-56" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontStyle=1;sketch=1;curveFitting=1;jiggle=2;" value="Authentication &amp;amp; Authorization" vertex="1">
+          <mxGeometry height="30" width="200" x="105.5" y="113" as="geometry" />
+        </mxCell>
+        <mxCell id="s7sy5UYk_kNAYk7Cmqw4-1" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="property" vertex="1">
+          <mxGeometry height="303" width="140" x="706" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="s7sy5UYk_kNAYk7Cmqw4-2" parent="s7sy5UYk_kNAYk7Cmqw4-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="- property_id&lt;div&gt;[bigint, pk]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="57" width="140" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="s7sy5UYk_kNAYk7Cmqw4-3" parent="s7sy5UYk_kNAYk7Cmqw4-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="- property_name&lt;div&gt;[varchar]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="51" width="140" y="87" as="geometry" />
+        </mxCell>
+        <mxCell id="s7sy5UYk_kNAYk7Cmqw4-4" parent="s7sy5UYk_kNAYk7Cmqw4-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="- property_address&lt;div&gt;[text]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="47" width="140" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="A6ADh7u9PMfzOb6IQ9Wu-3" parent="s7sy5UYk_kNAYk7Cmqw4-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="- workspace_id&lt;div&gt;[fk]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="47" width="140" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="s7sy5UYk_kNAYk7Cmqw4-5" parent="s7sy5UYk_kNAYk7Cmqw4-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="- created_at&lt;div&gt;[timestampz]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="71" width="140" y="232" as="geometry" />
+        </mxCell>
+        <mxCell id="s7sy5UYk_kNAYk7Cmqw4-8" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="rental_unit" vertex="1">
+          <mxGeometry height="354" width="140" x="644" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="s7sy5UYk_kNAYk7Cmqw4-9" parent="s7sy5UYk_kNAYk7Cmqw4-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="- unit_id&lt;div&gt;[bigint, pk]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="140" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="s7sy5UYk_kNAYk7Cmqw4-10" parent="s7sy5UYk_kNAYk7Cmqw4-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="- unit_name&lt;div&gt;[varchar]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="51" width="140" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="A6ADh7u9PMfzOb6IQ9Wu-5" parent="s7sy5UYk_kNAYk7Cmqw4-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- unit_status&lt;div&gt;[varchar(30), check (unit_status IN (&#39;AVAILABLE&#39;,&#39;OCCUPIED&#39;, &#39;UNDER_MAINTENANCE&#39;, &#39;UNAVAILABLE&#39;))]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="96" width="140" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="s7sy5UYk_kNAYk7Cmqw4-19" parent="s7sy5UYk_kNAYk7Cmqw4-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="- property_id&lt;div&gt;[fk]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="47" width="140" y="217" as="geometry" />
+        </mxCell>
+        <mxCell id="A6ADh7u9PMfzOb6IQ9Wu-6" parent="s7sy5UYk_kNAYk7Cmqw4-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="[&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;UNIQUE (property_id, unit_name)]&lt;/span&gt;" vertex="1">
+          <mxGeometry height="47" width="140" y="264" as="geometry" />
+        </mxCell>
+        <mxCell id="s7sy5UYk_kNAYk7Cmqw4-12" parent="s7sy5UYk_kNAYk7Cmqw4-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="- created_at&lt;div&gt;[timestampz]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="43" width="140" y="311" as="geometry" />
+        </mxCell>
+        <mxCell id="s7sy5UYk_kNAYk7Cmqw4-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;fontStyle=1;sketch=1;curveFitting=1;jiggle=2;" value="Property and Unit" vertex="1">
+          <mxGeometry height="30" width="126" x="673" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="s7sy5UYk_kNAYk7Cmqw4-21" edge="1" parent="1" source="s7sy5UYk_kNAYk7Cmqw4-2" style="edgeStyle=entityRelationEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=ERmany;endFill=0;sketch=1;curveFitting=1;jiggle=2;" target="s7sy5UYk_kNAYk7Cmqw4-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-1" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="tenants" vertex="1">
+          <mxGeometry height="583" width="140" x="-147" y="831" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-2" parent="8L8OD1LxdKQ9QLRkDvUj-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="- tenant_id&lt;div&gt;[bigint, pk]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="140" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="A6ADh7u9PMfzOb6IQ9Wu-7" parent="8L8OD1LxdKQ9QLRkDvUj-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="- workspace_id&lt;div&gt;[fk]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="47" width="140" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-3" parent="8L8OD1LxdKQ9QLRkDvUj-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="- first_name&lt;div&gt;[varchar]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="47" width="140" y="117" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-4" parent="8L8OD1LxdKQ9QLRkDvUj-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="- last_name&lt;div&gt;[varchart]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="47" width="140" y="164" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-5" parent="8L8OD1LxdKQ9QLRkDvUj-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="- nid&lt;div&gt;[varchar, uniques]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="47" width="140" y="211" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-6" parent="8L8OD1LxdKQ9QLRkDvUj-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="- contact&lt;div&gt;[varchar]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="47" width="140" y="258" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-7" parent="8L8OD1LxdKQ9QLRkDvUj-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="- address&lt;div&gt;[text, nullable]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="47" width="140" y="305" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-9" parent="8L8OD1LxdKQ9QLRkDvUj-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="- marital_status&lt;div&gt;[varchar, check(&#39;single&#39;, &#39;married&#39;, &#39;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;divorced&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&#39;, &#39;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;widowed&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&#39;)]&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="83" width="140" y="352" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-10" parent="8L8OD1LxdKQ9QLRkDvUj-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="- occupation&lt;div&gt;[varchar]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="47" width="140" y="435" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-11" parent="8L8OD1LxdKQ9QLRkDvUj-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="- image_url&lt;div&gt;[varchar]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="47" width="140" y="482" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-45" parent="8L8OD1LxdKQ9QLRkDvUj-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="- created_at&lt;div&gt;[timestampz]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="54" width="140" y="529" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-16" edge="1" parent="1" source="s7sy5UYk_kNAYk7Cmqw4-9" style="edgeStyle=entityRelationEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.956;entryY=0.416;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=ERmany;endFill=0;sketch=1;curveFitting=1;jiggle=2;" target="8L8OD1LxdKQ9QLRkDvUj-14">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="533.25341796875" y="816.1374816894531" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-20" edge="1" parent="1" source="8L8OD1LxdKQ9QLRkDvUj-2" style="edgeStyle=entityRelationEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERmany;endFill=0;sketch=1;curveFitting=1;jiggle=2;" target="8L8OD1LxdKQ9QLRkDvUj-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-75" edge="1" parent="1" source="8L8OD1LxdKQ9QLRkDvUj-13" style="edgeStyle=entityRelationEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=ERmany;endFill=0;sketch=1;curveFitting=1;jiggle=2;" target="8L8OD1LxdKQ9QLRkDvUj-63">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-81" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="payments" vertex="1">
+          <mxGeometry height="489" width="140" x="823" y="1533" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-82" parent="8L8OD1LxdKQ9QLRkDvUj-81" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="- payment_id&lt;div&gt;[bigint, pk]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="140" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-83" parent="8L8OD1LxdKQ9QLRkDvUj-81" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="- payment_date&lt;div&gt;[date]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="140" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-85" parent="8L8OD1LxdKQ9QLRkDvUj-81" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="- payment_method&lt;div&gt;[varchar]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="140" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-88" parent="8L8OD1LxdKQ9QLRkDvUj-81" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="- paid_amount&lt;div&gt;[numeric,&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;CHECK (paid_amount &amp;gt; 0)&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;]&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="64" width="140" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-86" parent="8L8OD1LxdKQ9QLRkDvUj-81" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="- transaction_id&lt;div&gt;[varchar, nullable]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="140" y="224" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-87" parent="8L8OD1LxdKQ9QLRkDvUj-81" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="- receipt_no&lt;div&gt;[varchar]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="140" y="264" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-95" parent="8L8OD1LxdKQ9QLRkDvUj-81" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="- status&lt;div&gt;[varchar, default &#39;completed&#39; check&amp;nbsp;&lt;span class=&quot;hljs-keyword&quot; style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;CHECK&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt; (status &lt;/span&gt;&lt;span class=&quot;hljs-keyword&quot; style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;IN&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt; (&lt;/span&gt;&lt;span class=&quot;hljs-string&quot; style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&#39;completed&#39;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;, &lt;/span&gt;&lt;span class=&quot;hljs-string&quot; style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&#39;void&#39;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;))&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="91" width="140" y="304" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-93" parent="8L8OD1LxdKQ9QLRkDvUj-81" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="- tenancy_id&lt;div&gt;[fk]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="140" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-42" parent="8L8OD1LxdKQ9QLRkDvUj-81" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="- created_at&lt;div&gt;[timestampz]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="54" width="140" y="435" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-89" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=39;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="payment_allocations" vertex="1">
+          <mxGeometry height="337" width="140" x="328" y="1635" as="geometry">
+            <mxRectangle height="30" width="145" x="315" y="1537" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-90" parent="8L8OD1LxdKQ9QLRkDvUj-89" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="- alloction_id&lt;div&gt;[bigint, pk]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="43" width="140" y="39" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-91" parent="8L8OD1LxdKQ9QLRkDvUj-89" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="- payment_id&lt;div&gt;[fk]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="47" width="140" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-92" parent="8L8OD1LxdKQ9QLRkDvUj-89" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="- obligation_id&lt;div&gt;[fk]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="43" width="140" y="129" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-98" parent="8L8OD1LxdKQ9QLRkDvUj-89" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="- allocated_amount&lt;div&gt;[numeric, notnull,&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;span class=&quot;hljs-keyword&quot; style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;CHECK&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt; (allocated_amount &lt;/span&gt;&lt;span class=&quot;hljs-operator&quot; style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;gt;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt; &lt;/span&gt;&lt;span class=&quot;hljs-number&quot; style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;0&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="79" width="140" y="172" as="geometry" />
+        </mxCell>
+        <mxCell id="2V2z7czBg8QUe03Tiiiw-7" parent="8L8OD1LxdKQ9QLRkDvUj-89" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="[UNIQUE (payment_id, obligation_id)]" vertex="1">
+          <mxGeometry height="43" width="140" y="251" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-99" parent="8L8OD1LxdKQ9QLRkDvUj-89" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="- created_at&lt;div&gt;[timestampz]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="43" width="140" y="294" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-96" edge="1" parent="1" source="8L8OD1LxdKQ9QLRkDvUj-82" style="edgeStyle=entityRelationEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=ERmany;endFill=0;sketch=1;curveFitting=1;jiggle=2;" target="8L8OD1LxdKQ9QLRkDvUj-91">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-97" edge="1" parent="1" source="8L8OD1LxdKQ9QLRkDvUj-23" style="edgeStyle=entityRelationEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=ERmany;endFill=0;sketch=1;curveFitting=1;jiggle=2;" target="8L8OD1LxdKQ9QLRkDvUj-92">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-22" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="&lt;code&gt;rent_obligations&lt;/code&gt;" vertex="1">
+          <mxGeometry height="461" width="157" x="564" y="918" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-23" parent="8L8OD1LxdKQ9QLRkDvUj-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- obligation_id&lt;div&gt;[bigint, pk]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="47" width="157" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-63" parent="8L8OD1LxdKQ9QLRkDvUj-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- tenancy_id&lt;div&gt;[fk]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="43" width="157" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-41" parent="8L8OD1LxdKQ9QLRkDvUj-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- billing_month&lt;div&gt;[date]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="43" width="157" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-76" parent="8L8OD1LxdKQ9QLRkDvUj-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- a,mount_due&lt;div&gt;[numeric]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="47" width="157" y="163" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-24" parent="8L8OD1LxdKQ9QLRkDvUj-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- due_date&lt;div&gt;[date]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="47" width="157" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-105" parent="8L8OD1LxdKQ9QLRkDvUj-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- status&amp;nbsp;&lt;div&gt;&lt;span class=&quot;hljs-type&quot;&gt;[VARCHAR&lt;/span&gt;(&lt;span class=&quot;hljs-number&quot;&gt;20&lt;/span&gt;) &lt;span class=&quot;hljs-keyword&quot;&gt;NOT&lt;/span&gt; &lt;span class=&quot;hljs-keyword&quot;&gt;NULL&lt;/span&gt; &lt;span class=&quot;hljs-keyword&quot;&gt;DEFAULT&lt;/span&gt; &lt;span class=&quot;hljs-string&quot;&gt;&#39;unpaid&#39;,&amp;nbsp;&lt;/span&gt;&lt;span class=&quot;hljs-keyword&quot;&gt;CHECK&lt;/span&gt; (status &lt;span class=&quot;hljs-keyword&quot;&gt;IN&lt;/span&gt; (&lt;span class=&quot;hljs-string&quot;&gt;&#39;unpaid&#39;&lt;/span&gt;, &lt;span class=&quot;hljs-string&quot;&gt;&#39;partial&#39;&lt;/span&gt;, &lt;span class=&quot;hljs-string&quot;&gt;&#39;paid&#39;&lt;/span&gt;))]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="83" width="157" y="257" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-106" parent="8L8OD1LxdKQ9QLRkDvUj-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="[UNIQUE (tenancy_id, billing_month)]" vertex="1">
+          <mxGeometry height="67" width="157" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-46" parent="8L8OD1LxdKQ9QLRkDvUj-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- created_at&lt;div&gt;[timestampz]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="54" width="157" y="407" as="geometry" />
+        </mxCell>
+        <mxCell id="R4KaF5R6w-9cmmno28Yk-2" edge="1" parent="1" source="kQxTsT_R_20wLwrh2PME-16" style="edgeStyle=entityRelationEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=ERmany;endFill=0;sketch=1;curveFitting=1;jiggle=2;" target="kQxTsT_R_20wLwrh2PME-48">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A6ADh7u9PMfzOb6IQ9Wu-4" edge="1" parent="1" source="kQxTsT_R_20wLwrh2PME-47" style="edgeStyle=entityRelationEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=ERmany;endFill=0;sketch=1;curveFitting=1;jiggle=2;" target="A6ADh7u9PMfzOb6IQ9Wu-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A6ADh7u9PMfzOb6IQ9Wu-10" edge="1" parent="1" source="kQxTsT_R_20wLwrh2PME-47" style="edgeStyle=entityRelationEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=ERmany;endFill=0;sketch=1;curveFitting=1;jiggle=2;" target="A6ADh7u9PMfzOb6IQ9Wu-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A6ADh7u9PMfzOb6IQ9Wu-17" connectable="0" parent="1" style="group;sketch=1;curveFitting=1;jiggle=2;" value="" vertex="1">
+          <mxGeometry height="835" width="354" x="-130" y="804" as="geometry" />
+        </mxCell>
+        <mxCell id="A6ADh7u9PMfzOb6IQ9Wu-16" parent="A6ADh7u9PMfzOb6IQ9Wu-17" style="rounded=1;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;align=left;sketch=1;curveFitting=1;jiggle=2;" value="&lt;div&gt;&lt;div&gt;&lt;font face=&quot;Lucida Console&quot;&gt;CHECK (&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Lucida Console&quot;&gt;&amp;nbsp; &amp;nbsp; (due_day_type = &#39;FIXED_DAY&#39;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Lucida Console&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; AND due_day BETWEEN 1 AND 31)&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Lucida Console&quot;&gt;&amp;nbsp; &amp;nbsp; OR&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Lucida Console&quot;&gt;&amp;nbsp; &amp;nbsp; (due_day_type = &#39;LAST_DAY_OF_MONTH&#39;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Lucida Console&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; AND due_day IS NULL)&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Lucida Console&quot;&gt;);&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;font face=&quot;Lucida Console&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;font face=&quot;Lucida Console&quot;&gt;CREATE UNIQUE INDEX uq_active_tenancy_per_unitON tenancies (unit_id)WHERE status = &#39;ACTIVE&#39;;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="195" width="262" x="-20" y="773" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-12" parent="A6ADh7u9PMfzOb6IQ9Wu-17" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="tenancy" vertex="1">
+          <mxGeometry height="835.3326873385014" width="140" x="214" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-13" parent="8L8OD1LxdKQ9QLRkDvUj-12" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- tenancy_id&lt;div&gt;[bigint, pk]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="43.15245478036176" width="140" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-14" parent="8L8OD1LxdKQ9QLRkDvUj-12" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- unit_id&lt;div&gt;[fk]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="46.38888888888889" width="140" y="73.15245478036175" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-19" parent="8L8OD1LxdKQ9QLRkDvUj-12" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- tenant_id&lt;div&gt;[fk]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="43.15245478036176" width="140" y="119.54134366925064" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-15" parent="8L8OD1LxdKQ9QLRkDvUj-12" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- monthly_rent&lt;div&gt;[numeric,&amp;nbsp;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;CHECK (monthly_rent &amp;gt; 0)&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;]&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72.28036175710595" width="140" y="162.6937984496124" as="geometry" />
+        </mxCell>
+        <mxCell id="A6ADh7u9PMfzOb6IQ9Wu-11" parent="8L8OD1LxdKQ9QLRkDvUj-12" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="- due_day&lt;div&gt;[smallint]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="58.25581395348838" width="140" y="234.97416020671835" as="geometry" />
+        </mxCell>
+        <mxCell id="2V2z7czBg8QUe03Tiiiw-25" parent="8L8OD1LxdKQ9QLRkDvUj-12" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="- due_day-type&lt;div&gt;[varchar]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="58.25581395348838" width="140" y="293.2299741602067" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-17" parent="8L8OD1LxdKQ9QLRkDvUj-12" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- start_date&lt;div&gt;[date]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="43.15245478036176" width="140" y="351.4857881136951" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-18" parent="8L8OD1LxdKQ9QLRkDvUj-12" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- end_date&lt;div&gt;[date, CHECK (end_date IS NULL OR end_date &amp;gt;= start_date)]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100.3294573643411" width="140" y="394.6382428940569" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-21" parent="8L8OD1LxdKQ9QLRkDvUj-12" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- tenancy_status&lt;div&gt;[varchar, check(&#39;ACTIVE&#39;, &#39;ENDED&#39;)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="76.59560723514213" width="140" y="494.96770025839794" as="geometry" />
+        </mxCell>
+        <mxCell id="A6ADh7u9PMfzOb6IQ9Wu-12" parent="8L8OD1LxdKQ9QLRkDvUj-12" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="- termination_reason&lt;div&gt;[text]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="58.25581395348838" width="140" y="571.56330749354" as="geometry" />
+        </mxCell>
+        <mxCell id="8L8OD1LxdKQ9QLRkDvUj-44" parent="8L8OD1LxdKQ9QLRkDvUj-12" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="- created_at&lt;div&gt;[timestampz]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="58.25581395348838" width="140" y="629.8191214470285" as="geometry" />
+        </mxCell>
+        <mxCell id="A6ADh7u9PMfzOb6IQ9Wu-13" parent="8L8OD1LxdKQ9QLRkDvUj-12" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="&lt;div&gt;[CHECK (monthly_rent &amp;gt;= 0)]&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;[CHECK (due_day BETWEEN 1 AND 31)]&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;[CHECK (end_date IS NULL OR end_date &amp;gt;= start_date)]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="147.2577519379845" width="140" y="688.0749354005169" as="geometry" />
+        </mxCell>
+        <mxCell id="2V2z7czBg8QUe03Tiiiw-8" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="&lt;code&gt;expenses&lt;/code&gt;" vertex="1">
+          <mxGeometry height="587" width="157" x="1046" y="945" as="geometry" />
+        </mxCell>
+        <mxCell id="2V2z7czBg8QUe03Tiiiw-9" parent="2V2z7czBg8QUe03Tiiiw-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- expense_id&lt;div&gt;[bigint, pk]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="47" width="157" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="2V2z7czBg8QUe03Tiiiw-10" parent="2V2z7czBg8QUe03Tiiiw-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- workspace_id&lt;div&gt;[fk]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="43" width="157" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="2V2z7czBg8QUe03Tiiiw-11" parent="2V2z7czBg8QUe03Tiiiw-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- property_id&lt;div&gt;[fk]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="43" width="157" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="2V2z7czBg8QUe03Tiiiw-12" parent="2V2z7czBg8QUe03Tiiiw-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- unit_id&lt;div&gt;[fk, nullable]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="47" width="157" y="163" as="geometry" />
+        </mxCell>
+        <mxCell id="2V2z7czBg8QUe03Tiiiw-13" parent="2V2z7czBg8QUe03Tiiiw-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- category&lt;div&gt;[varchar]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="47" width="157" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="2V2z7czBg8QUe03Tiiiw-20" parent="2V2z7czBg8QUe03Tiiiw-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- billing_month&lt;div&gt;[date]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="47" width="157" y="257" as="geometry" />
+        </mxCell>
+        <mxCell id="2V2z7czBg8QUe03Tiiiw-21" parent="2V2z7czBg8QUe03Tiiiw-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- amount&lt;div&gt;[numeric]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="54" width="157" y="304" as="geometry" />
+        </mxCell>
+        <mxCell id="2V2z7czBg8QUe03Tiiiw-22" parent="2V2z7czBg8QUe03Tiiiw-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- expense_date&lt;div&gt;[date]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="67" width="157" y="358" as="geometry" />
+        </mxCell>
+        <mxCell id="2V2z7czBg8QUe03Tiiiw-23" parent="2V2z7czBg8QUe03Tiiiw-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- reference_number&lt;div&gt;[varchar]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="54" width="157" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="2V2z7czBg8QUe03Tiiiw-24" parent="2V2z7czBg8QUe03Tiiiw-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- description&lt;div&gt;[text]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="54" width="157" y="479" as="geometry" />
+        </mxCell>
+        <mxCell id="2V2z7czBg8QUe03Tiiiw-16" parent="2V2z7czBg8QUe03Tiiiw-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- created_at&lt;div&gt;[timestampz]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="54" width="157" y="533" as="geometry" />
+        </mxCell>
+        <mxCell id="2V2z7czBg8QUe03Tiiiw-18" edge="1" parent="1" source="s7sy5UYk_kNAYk7Cmqw4-2" style="edgeStyle=entityRelationEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=ERmany;endFill=0;sketch=1;curveFitting=1;jiggle=2;" target="2V2z7czBg8QUe03Tiiiw-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2V2z7czBg8QUe03Tiiiw-19" edge="1" parent="1" source="s7sy5UYk_kNAYk7Cmqw4-9" style="edgeStyle=entityRelationEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=ERmany;endFill=0;sketch=1;curveFitting=1;jiggle=2;" target="2V2z7czBg8QUe03Tiiiw-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="nfpQF6fR1ehujcamxBlu" name="Dumpstar driver">
+    <mxGraphModel dx="1095" dy="671" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="M6-EKZM345V6bWHN5Emp-1" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="bills" vertex="1">
+          <mxGeometry height="606" width="157" x="230" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="M6-EKZM345V6bWHN5Emp-2" parent="M6-EKZM345V6bWHN5Emp-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- bill_id&lt;div&gt;[bigint, pk]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="47" width="157" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="M6-EKZM345V6bWHN5Emp-3" parent="M6-EKZM345V6bWHN5Emp-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- bill_month&lt;div&gt;[date]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="43" width="157" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="M6-EKZM345V6bWHN5Emp-4" parent="M6-EKZM345V6bWHN5Emp-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- tenancy_id&lt;div&gt;[fk]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="43" width="157" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="M6-EKZM345V6bWHN5Emp-5" parent="M6-EKZM345V6bWHN5Emp-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- rent_amount (backend)&lt;div&gt;[numeric, nullable]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="47" width="157" y="163" as="geometry" />
+        </mxCell>
+        <mxCell id="M6-EKZM345V6bWHN5Emp-6" parent="M6-EKZM345V6bWHN5Emp-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- electric_bill (backend)&lt;div&gt;[numeric, nullable]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="47" width="157" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="M6-EKZM345V6bWHN5Emp-7" parent="M6-EKZM345V6bWHN5Emp-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- gas_bill&lt;div&gt;[numeric, nullable]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="47" width="157" y="257" as="geometry" />
+        </mxCell>
+        <mxCell id="M6-EKZM345V6bWHN5Emp-8" parent="M6-EKZM345V6bWHN5Emp-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- tatal_bill_amount (backend)&lt;div&gt;[numeric]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="58" width="157" y="304" as="geometry" />
+        </mxCell>
+        <mxCell id="M6-EKZM345V6bWHN5Emp-9" parent="M6-EKZM345V6bWHN5Emp-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- e_bill_id&lt;div&gt;[fk, nullable]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="157" y="362" as="geometry" />
+        </mxCell>
+        <mxCell id="M6-EKZM345V6bWHN5Emp-10" parent="M6-EKZM345V6bWHN5Emp-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- status&amp;nbsp;&lt;div&gt;&lt;span class=&quot;hljs-type&quot;&gt;[VARCHAR&lt;/span&gt;(&lt;span class=&quot;hljs-number&quot;&gt;20&lt;/span&gt;) &lt;span class=&quot;hljs-keyword&quot;&gt;NOT&lt;/span&gt; &lt;span class=&quot;hljs-keyword&quot;&gt;NULL&lt;/span&gt; &lt;span class=&quot;hljs-keyword&quot;&gt;DEFAULT&lt;/span&gt; &lt;span class=&quot;hljs-string&quot;&gt;&#39;unpaid&#39;,&amp;nbsp;&lt;/span&gt;&lt;span class=&quot;hljs-keyword&quot;&gt;CHECK&lt;/span&gt; (status &lt;span class=&quot;hljs-keyword&quot;&gt;IN&lt;/span&gt; (&lt;span class=&quot;hljs-string&quot;&gt;&#39;unpaid&#39;&lt;/span&gt;, &lt;span class=&quot;hljs-string&quot;&gt;&#39;partial&#39;&lt;/span&gt;, &lt;span class=&quot;hljs-string&quot;&gt;&#39;paid&#39;&lt;/span&gt;))]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="83" width="157" y="402" as="geometry" />
+        </mxCell>
+        <mxCell id="M6-EKZM345V6bWHN5Emp-11" parent="M6-EKZM345V6bWHN5Emp-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="[UNIQUE (tenancy_id, bill_month)]" vertex="1">
+          <mxGeometry height="67" width="157" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="M6-EKZM345V6bWHN5Emp-12" parent="M6-EKZM345V6bWHN5Emp-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- created_at&lt;div&gt;[timestampz]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="54" width="157" y="552" as="geometry" />
+        </mxCell>
+        <mxCell id="M6-EKZM345V6bWHN5Emp-13" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="electric_bill" vertex="1">
+          <mxGeometry height="567.5" width="140" x="427" y="128.5" as="geometry" />
+        </mxCell>
+        <mxCell id="M6-EKZM345V6bWHN5Emp-14" parent="M6-EKZM345V6bWHN5Emp-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="- e_bill_id&lt;div&gt;[pk, bigint]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="140" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="M6-EKZM345V6bWHN5Emp-15" parent="M6-EKZM345V6bWHN5Emp-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="- unit_id&lt;div&gt;[fk]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="36.5" width="140" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="M6-EKZM345V6bWHN5Emp-16" parent="M6-EKZM345V6bWHN5Emp-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="- bill_month&lt;div&gt;[date]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="54" width="140" y="106.5" as="geometry" />
+        </mxCell>
+        <mxCell id="M6-EKZM345V6bWHN5Emp-17" parent="M6-EKZM345V6bWHN5Emp-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="- currect_reading&lt;div&gt;[numeric]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="47" width="140" y="160.5" as="geometry" />
+        </mxCell>
+        <mxCell id="M6-EKZM345V6bWHN5Emp-18" parent="M6-EKZM345V6bWHN5Emp-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="- previous&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;_reading&lt;/span&gt;&lt;div&gt;&lt;div&gt;[numeric]&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="47" width="140" y="207.5" as="geometry" />
+        </mxCell>
+        <mxCell id="M6-EKZM345V6bWHN5Emp-19" parent="M6-EKZM345V6bWHN5Emp-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="- unit_used&lt;div&gt;[numeric]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="47" width="140" y="254.5" as="geometry" />
+        </mxCell>
+        <mxCell id="M6-EKZM345V6bWHN5Emp-20" parent="M6-EKZM345V6bWHN5Emp-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="- cost_per_unit&lt;div&gt;[numeric]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="47" width="140" y="301.5" as="geometry" />
+        </mxCell>
+        <mxCell id="M6-EKZM345V6bWHN5Emp-21" parent="M6-EKZM345V6bWHN5Emp-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="- electric_bill_amount&lt;div&gt;[numeric]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="47" width="140" y="348.5" as="geometry" />
+        </mxCell>
+        <mxCell id="M6-EKZM345V6bWHN5Emp-22" parent="M6-EKZM345V6bWHN5Emp-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="- created_at&lt;div&gt;[timestampz]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="54" width="140" y="395.5" as="geometry" />
+        </mxCell>
+        <mxCell id="M6-EKZM345V6bWHN5Emp-23" parent="M6-EKZM345V6bWHN5Emp-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="[UNIQUE (unit_id, bill_month)]" vertex="1">
+          <mxGeometry height="54" width="140" y="449.5" as="geometry" />
+        </mxCell>
+        <mxCell id="M6-EKZM345V6bWHN5Emp-24" parent="M6-EKZM345V6bWHN5Emp-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https://fonts.googleapis.com/css?family=Architects+Daughter;sketch=1;curveFitting=1;jiggle=2;" value="[CHECK (current_reading &amp;gt;= previous_reading)]" vertex="1">
+          <mxGeometry height="64" width="140" y="503.5" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
