@@ -1,6 +1,6 @@
 <mxfile host="Electron" pages="2">
   <diagram name="main" id="gTmmBczwdM45yIpHa1qU">
-    <mxGraphModel dx="2310" dy="895" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2841" dy="1220" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -165,7 +165,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="8L8OD1LxdKQ9QLRkDvUj-81" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="payments" vertex="1">
-          <mxGeometry height="489" width="140" x="823" y="1533" as="geometry" />
+          <mxGeometry height="489" width="140" x="813" y="1379" as="geometry" />
         </mxCell>
         <mxCell id="8L8OD1LxdKQ9QLRkDvUj-82" parent="8L8OD1LxdKQ9QLRkDvUj-81" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="- payment_id&lt;div&gt;[bigint, pk]&lt;/div&gt;" vertex="1">
           <mxGeometry height="50" width="140" y="30" as="geometry" />
@@ -195,7 +195,7 @@
           <mxGeometry height="54" width="140" y="435" as="geometry" />
         </mxCell>
         <mxCell id="8L8OD1LxdKQ9QLRkDvUj-89" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=39;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;sketch=1;curveFitting=1;jiggle=2;" value="payment_allocations" vertex="1">
-          <mxGeometry height="337" width="140" x="328" y="1635" as="geometry">
+          <mxGeometry height="337" width="140" x="318" y="1481" as="geometry">
             <mxRectangle height="30" width="145" x="315" y="1537" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
@@ -305,7 +305,7 @@
           <mxGeometry height="147.2577519379845" width="140" y="688.0749354005169" as="geometry" />
         </mxCell>
         <mxCell id="2V2z7czBg8QUe03Tiiiw-8" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;hachureGap=4;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="&lt;code&gt;expenses&lt;/code&gt;" vertex="1">
-          <mxGeometry height="587" width="157" x="1046" y="945" as="geometry" />
+          <mxGeometry height="587" width="157" x="987" y="765" as="geometry" />
         </mxCell>
         <mxCell id="2V2z7czBg8QUe03Tiiiw-9" parent="2V2z7czBg8QUe03Tiiiw-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;labelBackgroundColor=default;sketch=1;curveFitting=1;jiggle=2;" value="- expense_id&lt;div&gt;[bigint, pk]&lt;/div&gt;" vertex="1">
           <mxGeometry height="47" width="157" y="30" as="geometry" />
