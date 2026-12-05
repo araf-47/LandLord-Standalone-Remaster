@@ -9,7 +9,7 @@
 --
 -- Run this script against an empty database.
 
-BEGIN;
+-- BEGIN; -- if I am using flyway, I should remove this because Flyway automatically wraps each PostgreSQL migration script in its own transaction by default. Leaving manual BEGIN; and COMMIT; statements in the file interferes with Flyway's transaction management—PostgreSQL will warn that a transaction is already in progress, and your COMMIT; will end Flyway's transaction prematurely.
 
 -- 1. Users and workspaces
 
@@ -61,20 +61,22 @@ CREATE TABLE rental_unit (
 
 -- 3. Tenants and tenancies
 -- MVP rule: one tenant is linked directly to each tenancy.
+-- patched : the uppercase status problem.
 
 CREATE TABLE tenants (
     tenant_id       BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     workspace_id    BIGINT NOT NULL REFERENCES workspaces(workspace_id),
     first_name      VARCHAR(100) NOT NULL,
     last_name       VARCHAR(100) NOT NULL,
-    nid             VARCHAR(30) UNIQUE,
+    nid             VARCHAR(30),
     contact         VARCHAR(30) NOT NULL,
     address         TEXT,
     marital_status  VARCHAR(20)
-        CHECK (marital_status IN ('single', 'married', 'divorced', 'widowed')),
+        CHECK (marital_status IN ('SINGLE', 'MARRIED', 'DIVORCED', 'WIDOWED')),
     occupation      VARCHAR(100),
     image_url       VARCHAR(2048),
-    created_at      TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP
+    created_at      TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    CONSTRAINT uq_tenants_workspace_nid UNIQUE (workspace_id, nid)
 );
 
 CREATE TABLE tenancy (
@@ -96,6 +98,7 @@ CREATE TABLE tenancy (
 );
 
 -- 4. Rent obligations
+-- patched : the uppercase status problem.
 
 CREATE TABLE rent_obligations (
     obligation_id  BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
@@ -103,8 +106,8 @@ CREATE TABLE rent_obligations (
     billing_month  DATE NOT NULL,
     amount_due     NUMERIC(12, 2) NOT NULL CHECK (amount_due > 0),
     due_date       DATE NOT NULL,
-    status         VARCHAR(20) NOT NULL DEFAULT 'unpaid'
-        CHECK (status IN ('unpaid', 'partial', 'paid')),
+    status         VARCHAR(20) NOT NULL DEFAULT 'UNPAID'
+        CHECK (status IN ('UNPAID', 'PARTIAL', 'PAID')),
     created_at     TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
     CONSTRAINT uq_obligation_tenancy_month UNIQUE (tenancy_id, billing_month),
     CONSTRAINT chk_billing_month_first_day
@@ -112,6 +115,7 @@ CREATE TABLE rent_obligations (
 );
 
 -- 5. Payments and payment allocations
+-- patched : the uppercase status problem.
 
 CREATE TABLE payments (
     payment_id      BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
@@ -120,8 +124,8 @@ CREATE TABLE payments (
     paid_amount     NUMERIC(12, 2) NOT NULL CHECK (paid_amount > 0),
     transaction_id  VARCHAR(150),
     receipt_no      VARCHAR(100) NOT NULL UNIQUE,
-    status          VARCHAR(20) NOT NULL DEFAULT 'completed'
-        CHECK (status IN ('completed', 'void')),
+    status          VARCHAR(20) NOT NULL DEFAULT 'COMPLETED'
+        CHECK (status IN ('COMPLETED', 'VOID')),
     tenancy_id      BIGINT NOT NULL REFERENCES tenancy(tenancy_id),
     created_at      TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
@@ -192,7 +196,13 @@ CREATE INDEX idx_expenses_workspace_date
 CREATE INDEX idx_expenses_property_date
     ON expenses(property_id, expense_date);
 
-COMMIT;
+-- patch 2:
+-- (1) after CREATE TABLE tenancy:
+CREATE UNIQUE INDEX uq_active_tenancy_per_unit
+    ON tenancy (unit_id)
+    WHERE tenancy_status = 'ACTIVE';
+
+-- COMMIT; -- if I am using flyway, I should remove this because Flyway automatically wraps each PostgreSQL migration script in its own transaction by default. Leaving manual BEGIN; and COMMIT; statements in the file interferes with Flyway's transaction management—PostgreSQL will warn that a transaction is already in progress, and your COMMIT; will end Flyway's transaction prematurely.
 
 -- IMPORTANT APPLICATION-LEVEL RULES
 --
@@ -201,7 +211,7 @@ COMMIT;
 --    above ensure referenced rows exist, but do not by themselves prove that
 --    related rows belong to the same workspace.
 --
--- 2. Before creating an ACTIVE tenancy, check that the unit has no other
+-- 2. (Done. patched with a unique index) Before creating an ACTIVE tenancy, check that the unit has no other
 --    overlapping ACTIVE tenancy. This MVP schema intentionally does not use
 --    PostgreSQL exclusion constraints; perform this validation in a
 --    transactional service. Consider concurrency protection before launch.
@@ -211,7 +221,7 @@ COMMIT;
 --    payment amount or the remaining obligation amount. Do this in a
 --    transaction in the application.
 --
--- 4. Update an obligation's status (unpaid / partial / paid) based on its
+-- 4. (Done. patched with uppercase letter) Update an obligation's status (unpaid / partial / paid) based on its
 --    allocations in the same transaction.
 --
 -- 5. Use void/reversal records or status changes for corrections; do not
