@@ -81,7 +81,7 @@ Co-tenants, managers and staff roles, security deposits, utility billing, late f
 | Database | PostgreSQL |
 | Backend (planned) | Java + Spring Boot |
 | Data access (planned) | Spring Data JPA / Hibernate |
-| Migrations (planned) | Flyway or Liquibase, not decided yet |
+| Migrations (planned) | Flyway |
 | Diagramming | Draw.io, Mermaid |
 
 ***
@@ -131,7 +131,7 @@ erDiagram
     tenants {
         bigint tenant_id PK
         bigint workspace_id FK
-        varchar nid UK
+        varchar nid
     }
     tenancy {
         bigint tenancy_id PK
@@ -216,7 +216,7 @@ Right now "getting started" means getting the database running. There's nothing 
 
 ### Prerequisites
 
-- PostgreSQL (any recent version; the schema uses identity columns and partial features available in current releases)
+- PostgreSQL 10 or newer (the schema uses identity columns)
 - `psql`, or any SQL client that can run a script
 - Docker, optional, if you'd rather not install PostgreSQL
 
@@ -227,7 +227,7 @@ git clone https://github.com/YOUR_USERNAME/landlordsr.git
 cd landlordsr
 
 createdb landlordsr
-psql -d landlordsr -f database/landlord_phase1_schema_simple.sql
+psql -v ON_ERROR_STOP=1 -1 -d landlordsr -f database/landlord_phase1_schema_simple.sql
 ```
 
 ### Option 2: Docker
@@ -239,7 +239,7 @@ docker run --name landlordsr-db \
   -p 5432:5432 \
   -d postgres:16
 
-psql -h localhost -U postgres -d landlordsr \
+psql -v ON_ERROR_STOP=1 -1 -h localhost -U postgres -d landlordsr \
   -f database/landlord_phase1_schema_simple.sql
 ```
 
@@ -251,9 +251,9 @@ psql -d landlordsr -c "\dt"
 
 You should see ten tables: `users`, `workspaces`, `property`, `rental_unit`, `tenants`, `tenancy`, `rent_obligations`, `payments`, `payment_allocations` and `expenses`.
 
-The script is wrapped in a single transaction, so if anything fails you end up with an empty database rather than a half-built one. It's meant to run against an **empty** database.
+The script has no `BEGIN`/`COMMIT` of its own, because Flyway wraps each migration in a transaction. That's why the commands above use `-1` (run everything as one transaction) and `ON_ERROR_STOP` (stop at the first error): if anything fails you get an empty database rather than a half-built one. The script is meant to run against an **empty** database.
 
-> **Using Flyway or Liquibase later?** Those tools already wrap migrations in a transaction. Remove the `BEGIN;` and `COMMIT;` lines from the script before using it as a migration file.
+> **Using it with Flyway?** Once the backend exists, this file becomes the first migration: copy it to `backend/src/main/resources/db/migration/V1__phase1_schema.sql`. The name format matters (`V`, a version number, two underscores, a description), and the PostgreSQL module (`flyway-database-postgresql`) has to be on the classpath.
 
 ***
 
@@ -262,10 +262,10 @@ The script is wrapped in a single transaction, so if anything fails you end up w
 A `CHECK` constraint can only look at one row, so some rules can't live in the database. The schema file lists them at the bottom, and they're the first things the Spring Boot service layer needs to get right.
 
 1. **Workspace isolation.** Every tenant, property, unit, tenancy, payment and expense must belong to the logged-in user's workspace. The foreign keys prove a row *exists*, not that it's *yours*. The workspace always comes from the authenticated session, never from the request body.
-2. **No double-booking.** A unit can't have two overlapping ACTIVE tenancies. This check has to run inside a transaction, and it needs some protection against two requests arriving at the same moment.
+2. **No double-booking.** A unit can't have two ACTIVE tenancies at once. A partial unique index in the database is the safety net, but the service should still check first (for a friendly error), inside a transaction, and turn a violation into a clean 409. When swapping tenants, end the old tenancy before creating the new one.
 3. **Valid allocations.** A payment and the bill it pays must belong to the same tenancy. Allocations can't add up to more than the payment, or to more than the bill.
-4. **Bill status stays in sync.** After any allocation change, recompute `unpaid` / `partial` / `paid` in the same transaction.
-5. **Never delete financial history.** Mistakes get corrected with status changes (`void`, `ENDED`), not `DELETE`.
+4. **Bill status stays in sync.** After any allocation change, recompute `UNPAID` / `PARTIAL` / `PAID` in the same transaction.
+5. **Never delete financial history.** Mistakes get corrected with status changes (`VOID`, `ENDED`), not `DELETE`.
 
 Other things the application owns: calculating the real `due_date` (a due day of 31 in a 30-day month), keeping `unit_status` in sync with tenancies, validating currency and timezone values, and generating the monthly bills on a schedule.
 
@@ -281,7 +281,7 @@ A few choices worth explaining, since they're the ones people ask about.
 
 **Bills store their own `amount_due`.** It's a snapshot of the rent when the bill was created. If the rent goes up next July, last year's bills must not change.
 
-**Void, don't delete.** A mistaken payment is marked `void` and stops counting. The record stays, so an old receipt number still leads somewhere.
+**Void, don't delete.** A mistaken payment is marked `VOID` and stops counting. The record stays, so an old receipt number still leads somewhere.
 
 **`NUMERIC(12, 2)` for money.** Never floating point. In Java that means `BigDecimal`.
 
@@ -289,16 +289,16 @@ A few choices worth explaining, since they're the ones people ask about.
 
 **No cascading deletes.** The foreign keys use the default behaviour, which is to refuse to delete a parent that still has children. For financial data, that's the safe default.
 
+**One active tenancy per unit, enforced by the database.** A partial unique index (`WHERE tenancy_status = 'ACTIVE'`) lets history pile up as `ENDED` rows but rejects a second `ACTIVE` one, even if two requests arrive at the same instant.
+
 ***
 
 ## Known limitations
 
 Things I know about and have decided to live with for now, or still need to decide.
 
-- **`tenants.nid` is unique across the whole database.** With several landlords, one landlord's tenant would block another from registering the same person. Making it unique per workspace is probably the right fix.
 - **`payments.receipt_no` is globally unique.** That works if the system generates receipt numbers. It would clash if landlords typed their own.
-- **Double-booking isn't blocked by the database.** It's an application rule for now. A partial unique index on active tenancies would add a safety net.
-- **Status values mix upper and lower case** (`ACTIVE` vs `unpaid`). Java enums will need either matching constants or a converter.
+- **No scheduled (future) tenancies.** Only one ACTIVE tenancy can exist per unit and there is no `PENDING` status, so the next tenant's contract can only be created after the current one has ended.
 - **`due_day` is always required**, even when `due_day_type` is `LAST_DAY_OF_MONTH`, and nothing links the two columns.
 - **`payment_method` and expense `category` are free text**, so "Cash" and "cash" are different values until the app restricts them.
 - **No `updated_at` columns.** You can see when a row was created, not when it last changed.
@@ -354,12 +354,12 @@ If you want to send a pull request:
 
 ## License
 
-No license yet.
+Released under the [MIT License](LICENSE).
 
 ***
 
 ## Author
 
-Built by **Araf**, [@araf-47](https://github.com/araf-47).
+Built by **YOUR NAME**, [@YOUR_USERNAME](https://github.com/YOUR_USERNAME).
 
 If this schema helped you understand how a rent system fits together, a star on the repo is always appreciated.
